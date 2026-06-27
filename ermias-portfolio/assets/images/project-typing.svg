@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070a"/>
+      <stop offset="100%" stop-color="#0a1220"/>
+    </linearGradient>
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#4facfe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" rx="16"/>
+  <rect width="100%" height="100%" fill="none" stroke="rgba(0, 242, 254, 0.15)" stroke-width="2" rx="16"/>
+
+  <!-- Mockup Navigation Header -->
+  <rect x="0" y="0" width="600" height="40" fill="#080f1a" rx="16" />
+  <circle cx="25" cy="20" r="5" fill="#ef4444"/>
+  <circle cx="41" cy="20" r="5" fill="#f59e0b"/>
+  <circle cx="57" cy="20" r="5" fill="#10b981"/>
+  <text x="100" y="25" font-family="monospace" font-size="12" fill="#00f2fe">ASM_TYPING_ANALYZER.EXE (DOSBox-x)</text>
+
+  <!-- Text input area -->
+  <rect x="30" y="65" width="540" height="150" rx="8" fill="#020406" stroke="rgba(255, 255, 255, 0.05)"/>
+  
+  <text x="50" y="95" font-family="monospace" font-size="14" fill="#64748b" xml:space="preserve">To be or not to be, that is the question: Whether 'tis nobler</text>
+  <text x="50" y="120" font-family="monospace" font-size="14" fill="#64748b" xml:space="preserve">in the mind to suffer the slings and arrows of outrageous fortune</text>
+  
+  <!-- Typing progress overlaid -->
+  <text x="50" y="95" font-family="monospace" font-size="14" fill="#10b981" xml:space="preserve">To be or not to be, that is the</text>
+  <text x="312" y="95" font-family="monospace" font-size="14" fill="#ffffff" bgcolor="#00f2fe"> </text> <!-- simulated cursor -->
+  <rect x="312" y="81" width="10" height="18" fill="#00f2fe" opacity="0.8"/>
+
+  <!-- Stats Grid -->
+  <g transform="translate(30, 240)">
+    <!-- WPM Box -->
+    <rect x="0" y="0" width="165" height="120" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="30" font-family="sans-serif" font-size="12" fill="#94a3b8" font-weight="bold">TYPING SPEED</text>
+    <text x="20" y="80" font-family="monospace" font-size="42" font-weight="bold" fill="url(#neonCyan)">84</text>
+    <text x="80" y="80" font-family="sans-serif" font-size="16" fill="#94a3b8">WPM</text>
+
+    <!-- Accuracy Box -->
+    <rect x="187" y="0" width="165" height="120" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="30" font-family="sans-serif" font-size="12" fill="#94a3b8" font-weight="bold">ACCURACY</text>
+    <text x="20" y="80" font-family="monospace" font-size="42" font-weight="bold" fill="#10b981">98.2%</text>
+
+    <!-- ASM Details Box (Registers, etc) -->
+    <rect x="375" y="0" width="165" height="120" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+    <text x="15" y="25" font-family="monospace" font-size="10" fill="#a855f7">AX: 0054h  BX: 0002h</text>
+    <text x="15" y="45" font-family="monospace" font-size="10" fill="#a855f7">CX: 00B4h  DX: 001Ch</text>
+    <text x="15" y="70" font-family="monospace" font-size="10" fill="#94a3b8">IRQ 1 Handler: Active</text>
+    <text x="15" y="90" font-family="monospace" font-size="10" fill="#94a3b8">Timer Tick: INT 08h</text>
+    <text x="15" y="105" font-family="monospace" font-size="9" fill="#00f2fe">&gt; INTERRUPT-DRIVEN IO</text>
+  </g>
+</svg>

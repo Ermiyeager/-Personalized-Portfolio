@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090a0f"/>
+      <stop offset="100%" stop-color="#141824"/>
+    </linearGradient>
+    <linearGradient id="figmaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7262"/>
+      <stop offset="50%" stop-color="#a259ff"/>
+      <stop offset="100%" stop-color="#1abc9c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" rx="16"/>
+  <rect width="100%" height="100%" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" rx="16"/>
+
+  <!-- Mockup Navigation Header -->
+  <rect x="0" y="0" width="600" height="45" fill="#1e1e1e" rx="16" />
+  <circle cx="25" cy="22" r="5" fill="#ef4444"/>
+  <circle cx="41" cy="22" r="5" fill="#f59e0b"/>
+  <circle cx="57" cy="22" r="5" fill="#10b981"/>
+  
+  <!-- Editor Tools (mockup) -->
+  <rect x="180" y="10" width="240" height="25" rx="5" fill="#2c2c2c"/>
+  <rect x="185" y="14" width="17" height="17" rx="3" fill="#a259ff" opacity="0.8"/> <!-- Tool selection -->
+  <!-- Shape tool -->
+  <rect x="215" y="14" width="17" height="17" rx="2" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Pen Tool icon -->
+  <path d="M 245,28 L 253,20 C 255,18 257,18 259,20 L 259,20 C 261,22 261,24 259,26 L 251,34 Z" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Text tool -->
+  <text x="280" y="27" font-family="sans-serif" font-size="14" fill="#94a3b8" font-weight="bold">T</text>
+  
+  <!-- Canvas title -->
+  <text x="450" y="26" font-family="sans-serif" font-size="11" fill="#a259ff" font-weight="bold">Design System v1.0</text>
+
+  <!-- Left Sidebar (Layers) -->
+  <rect x="0" y="45" width="130" height="355" fill="#1e1e1e"/>
+  <text x="15" y="70" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Layers</text>
+  <text x="15" y="100" font-family="sans-serif" font-size="10" fill="#a259ff">◆ Header / Main</text>
+  <text x="15" y="125" font-family="sans-serif" font-size="10" fill="#94a3b8"># Hero Section</text>
+  <text x="15" y="150" font-family="sans-serif" font-size="10" fill="#94a3b8"># Features Grid</text>
+  <text x="25" y="170" font-family="sans-serif" font-size="9" fill="#64748b">↳ Card - Web Dev</text>
+  <text x="25" y="190" font-family="sans-serif" font-size="9" fill="#64748b">↳ Card - Mobile</text>
+  <text x="15" y="215" font-family="sans-serif" font-size="10" fill="#94a3b8"># Footer</text>
+
+  <!-- Right Sidebar (Inspector) -->
+  <rect x="470" y="45" width="130" height="355" fill="#1e1e1e"/>
+  <text x="485" y="70" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Design</text>
+  <text x="485" y="100" font-family="sans-serif" font-size="9" fill="#64748b">ALIGNMENT</text>
+  <rect x="485" y="110" width="100" height="20" rx="3" fill="#2c2c2c"/>
+  <text x="485" y="155" font-family="sans-serif" font-size="9" fill="#64748b">POSITION</text>
+  <text x="485" y="175" font-family="sans-serif" font-size="10" fill="#e2e8f0">X: 1040   Y: 320</text>
+  <text x="485" y="195" font-family="sans-serif" font-size="10" fill="#e2e8f0">W: 1440   H: 900</text>
+  <text x="485" y="225" font-family="sans-serif" font-size="9" fill="#64748b">FILL</text>
+  <!-- Gradient swatch -->
+  <rect x="485" y="235" width="40" height="15" rx="3" fill="url(#figmaGrad)"/>
+  <text x="532" y="247" font-family="sans-serif" font-size="9" fill="#e2e8f0">#GRAD</text>
+
+  <!-- Central Canvas -->
+  <!-- Wireframe layout -->
+  <g transform="translate(150, 75)">
+    <rect width="295" height="190" rx="6" fill="#111111" stroke="#333333" stroke-width="1.5"/>
+    <text x="15" y="25" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">Desktop Screen Mockup</text>
+    
+    <!-- Wireframe blocks -->
+    <rect x="15" y="45" width="265" height="35" rx="4" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 2"/>
+    <text x="147" y="66" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="middle">NAVBAR WIREFRAME</text>
+
+    <!-- Two columns wireframe -->
+    <rect x="15" y="90" width="125" height="85" rx="4" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 2"/>
+    <text x="77" y="137" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="middle">TEXT CONTAINER</text>
+
+    <rect x="155" y="90" width="125" height="85" rx="4" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 2"/>
+    <text x="217" y="137" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="middle">IMAGE PLACEHOLDER</text>
+  </g>
+  
+  <!-- Interactive prototyping lines (simulated) -->
+  <path d="M 290,265 C 290,320 220,320 220,335" fill="none" stroke="#a259ff" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="220" cy="335" r="3" fill="#a259ff"/>
+  <circle cx="290" cy="265" r="3" fill="#a259ff"/>
+
+  <!-- Palette swatch row below canvas -->
+  <g transform="translate(150, 280)">
+    <rect width="295" height="90" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+    <text x="15" y="20" font-family="sans-serif" font-size="10" font-weight="bold" fill="#ffffff">Design Palette</text>
+    <circle cx="25" cy="50" r="16" fill="#6366f1"/>
+    <circle cx="65" cy="50" r="16" fill="#a855f7"/>
+    <circle cx="105" cy="50" r="16" fill="#06b6d4"/>
+    <circle cx="145" cy="50" r="16" fill="#10b981"/>
+    <circle cx="185" cy="50" r="16" fill="#ec4899"/>
+    
+    <text x="220" y="47" font-family="sans-serif" font-size="9" fill="#94a3b8">Contrast Ratio</text>
+    <text x="220" y="62" font-family="sans-serif" font-size="12" font-weight="bold" fill="#10b981">7.42 : 1 (AAA)</text>
+  </g>
+</svg>

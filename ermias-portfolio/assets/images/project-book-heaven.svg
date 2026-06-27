@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <!-- Button Gradient -->
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" rx="16"/>
+  <rect width="100%" height="100%" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" rx="16"/>
+
+  <!-- Mockup Navigation Header -->
+  <rect x="0" y="0" width="600" height="50" fill="rgba(15, 23, 42, 0.6)" rx="16" />
+  <circle cx="25" cy="25" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="25" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="25" r="6" fill="#10b981"/>
+  <text x="120" y="30" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Book Heaven</text>
+  <rect x="250" y="15" width="200" height="20" rx="10" fill="rgba(255,255,255,0.1)"/>
+  <text x="260" y="29" font-family="sans-serif" font-size="10" fill="#94a3b8">Search books, authors...</text>
+
+  <!-- Main Hero Area of Mockup -->
+  <text x="40" y="100" font-family="sans-serif" font-size="24" font-weight="bold" fill="#ffffff">Your Digital Sanctuary</text>
+  <text x="40" y="125" font-family="sans-serif" font-size="12" fill="#94a3b8">Explore millions of ebooks, audiobooks, and interactive articles.</text>
+
+  <!-- Book Card 1 -->
+  <g transform="translate(40, 160)">
+    <rect width="150" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <!-- Book Cover -->
+    <rect x="15" y="15" width="120" height="110" rx="4" fill="url(#primaryGrad)"/>
+    <text x="75" y="75" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">FICTION</text>
+    <!-- Book Details -->
+    <text x="15" y="145" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">The Midnight Library</text>
+    <text x="15" y="160" font-family="sans-serif" font-size="10" fill="#94a3b8">Matt Haig</text>
+    <rect x="15" y="175" width="60" height="15" rx="3" fill="#6366f1"/>
+    <text x="45" y="186" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">$12.99</text>
+  </g>
+
+  <!-- Book Card 2 -->
+  <g transform="translate(225, 160)">
+    <rect width="150" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <!-- Book Cover -->
+    <rect x="15" y="15" width="120" height="110" rx="4" fill="#06b6d4"/>
+    <text x="75" y="75" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">TECH</text>
+    <!-- Book Details -->
+    <text x="15" y="145" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">Clean Code</text>
+    <text x="15" y="160" font-family="sans-serif" font-size="10" fill="#94a3b8">Robert C. Martin</text>
+    <rect x="15" y="175" width="60" height="15" rx="3" fill="#06b6d4"/>
+    <text x="45" y="186" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">$29.99</text>
+  </g>
+
+  <!-- Book Card 3 -->
+  <g transform="translate(410, 160)">
+    <rect width="150" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <!-- Book Cover -->
+    <rect x="15" y="15" width="120" height="110" rx="4" fill="#10b981"/>
+    <text x="75" y="75" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">DESIGN</text>
+    <!-- Book Details -->
+    <text x="15" y="145" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">Don't Make Me Think</text>
+    <text x="15" y="160" font-family="sans-serif" font-size="10" fill="#94a3b8">Steve Krug</text>
+    <rect x="15" y="175" width="60" height="15" rx="3" fill="#10b981"/>
+    <text x="45" y="186" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">$19.99</text>
+  </g>
+</svg>

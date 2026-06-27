@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Ermias Lemma | CS Student, Web & Mobile Developer, UI/UX Designer</title>
+  <meta name="description"
+    content="Professional portfolio of Ermias Lemma. Computer Science student, Full-stack Web Developer, Mobile Application Developer, and UI/UX Designer. View my projects, skills, and experience.">
+  <meta name="keywords"
+    content="Ermias Lemma, Portfolio, Web Developer, Mobile Developer, Flutter, React, UI/UX Designer, Computer Science Student, Student Developer">
+  <meta name="author" content="Ermias Lemma">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/Profile.jpg">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" role="status" aria-label="Loading page">
+    <div class="loader-container">
+      <div class="spinner"></div>
+      <div class="loader-text">DEVELOPING EXPERIENCE...</div>
+    </div>
+  </div>
+
+  <!-- Background Mesh Glows -->
+  <div class="bg-glowing-mesh" aria-hidden="true">
+    <div class="mesh-shape mesh-1"></div>
+    <div class="mesh-shape mesh-2"></div>
+    <div class="mesh-shape mesh-3"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header id="header">
+    <div class="container">
+      <a href="#home" class="logo" aria-label="Ermias Lemma Home">
+        <i class="fa-solid fa-code" aria-hidden="true"></i>
+        <span>Ermias</span>.dev
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="burger-menu" id="burger-menu" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Toggle navigation menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Text Details -->
+          <div class="hero-content reveal reveal-left">
+            <span class="hero-greeting">Hi there, welcome!</span>
+            <h1 class="hero-name">Hello, I'm <span>Ermias Lemma</span></h1>
+            <div class="hero-roles">
+              I am a <span id="typing-text">Web Developer</span><span class="typing-cursor" aria-hidden="true"></span>
+            </div>
+            <p class="hero-desc">
+              I create modern web applications, mobile experiences, and user-centered digital solutions that combine
+              functionality, performance, and beautiful design.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                Download Resume <i class="fa-solid fa-download" aria-hidden="true"></i>
+              </a>
+              <a href="#projects" class="btn btn-secondary">
+                View Projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="social-links">
+              <a href="www.linkedin.com/in/ermias-lemma-4a9a65376" target="_blank" rel="noopener noreferrer"
+                class="social-icon" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a href="https://github.com/ermiaslemma" target="_blank" rel="noopener noreferrer" class="social-icon"
+                aria-label="GitHub Profile">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="social-icon"
+                aria-label="Telegram Profile">
+                <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <!-- Profile Graphic Side -->
+          <div class="hero-image-wrapper reveal reveal-right">
+            <div class="hero-image-container">
+              <img src="assets/images/Profile.jpg" alt="Ermias Lemma Profile Avatar">
+            </div>
+            <!-- Floating badge 1 -->
+            <div class="hero-floating-badge badge-1" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <div class="hero-badge-title">CS Student</div>
+                <div class="hero-badge-desc"></div>
+              </div>
+            </div>
+            <!-- Floating badge 2 -->
+            <div class="hero-floating-badge badge-2" aria-hidden="true">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <div>
+                <div class="hero-badge-title">UX Thinker</div>
+                <div class="hero-badge-desc">User-Centered Focus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Get to Know Me</span>
+          <h2 class="section-title">About <span>Me</span></h2>
+          <div class="section-desc">A brief introduction to my career objectives, education, and professional path.
+          </div>
+        </div>
+        <div class="about-grid">
+          <!-- Profile image placeholder -->
+          <div class="about-image reveal reveal-left">
+            <img src="assets/images/Profile.jpg" alt="Ermias Lemma Personal Portrait">
+          </div>
+          <!-- Career details -->
+          <div class="about-text reveal reveal-right">
+            <h3>I am a passionate Computer Science student and software creator.</h3>
+            <p class="about-summary">
+              I am a passionate Computer Science student with experience in web development, mobile application
+              development, and user interface design. I enjoy transforming ideas into practical digital products that
+              solve real-world problems.
+            </p>
+            <!-- Details grid -->
+            <div class="about-info-grid">
+              <div class="about-info-item">
+                <div class="about-info-icon" aria-hidden="true">
+                  <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <div>
+                  <div class="about-info-title">Degree</div>
+                  <div class="about-info-val">B.Sc. Computer Science</div>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon" aria-hidden="true">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="about-info-title">Email</div>
+                  <div class="about-info-val">ermiaslemma2025@gmail.com</div>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon" aria-hidden="true">
+                  <i class="fa-solid fa-globe"></i>
+                </div>
+                <div>
+                  <div class="about-info-title">Work Mode</div>
+                  <div class="about-info-val">Remote / Hybrid</div>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="about-info-title">Location</div>
+                  <div class="about-info-val">Addis Ababa, Ethiopia</div>
+                </div>
+              </div>
+            </div>
+            <!-- Objectives -->
+            <div class="about-career">
+              <h4 class="about-career-title">Career Objectives</h4>
+              <p class="about-career-desc">
+                To build high-performance software applications that offer spectacular user experiences, while expanding
+                my expertise in cloud architecture, machine learning integrations, and mobile ecosystems. I strive to
+                connect tech and aesthetics to empower end-users.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">My Capabilities</span>
+          <h2 class="section-title">Technical <span>Skills</span></h2>
+          <div class="section-desc">My primary technologies, framework stack, UI design practices, and developer tools.
+          </div>
+        </div>
+        <div class="skills-grid">
+          <!-- Category 1: Frontend -->
+          <div class="skills-category glass-card reveal reveal-scale delay-1">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Frontend
+            </h3>
+            <div class="skills-container">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Bootstrap</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">jQuery</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Backend -->
+          <div class="skills-category glass-card reveal reveal-scale delay-2">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-server" aria-hidden="true"></i> Backend
+            </h3>
+            <div class="skills-container">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">PHP</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Firebase</span>
+                  <span class="skill-percentage">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="78"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Mobile Development -->
+          <div class="skills-category glass-card reveal reveal-scale delay-3">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Mobile Dev
+            </h3>
+            <div class="skills-container">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Flutter</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React Native</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Android Development</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: UI/UX Design -->
+          <div class="skills-category glass-card reveal reveal-scale delay-1">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> UI/UX Design
+            </h3>
+            <div class="skills-container">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Figma</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Adobe XD</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Wireframing</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Prototyping</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">User Research</span>
+                  <span class="skill-percentage">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="78"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Tools & Workflows -->
+          <div class="skills-category glass-card reveal reveal-scale delay-2">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-toolbox" aria-hidden="true"></i> Tools
+            </h3>
+            <div class="skills-container">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-percentage">86%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="86"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">XAMPP</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-percent="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">What I Offer</span>
+          <h2 class="section-title">My <span>Services</span></h2>
+          <div class="section-desc">A selection of services I provide for corporate, startup, and personal products.
+          </div>
+        </div>
+        <div class="services-grid">
+          <!-- Service 1: Web Development -->
+          <div class="service-card glass-card reveal reveal-scale delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p class="service-desc">
+              Building dynamic, database-driven web portals and enterprise software systems featuring robust backends,
+              scalability, and security structures.
+            </p>
+          </div>
+
+          <!-- Service 2: Mobile App Development -->
+          <div class="service-card glass-card reveal reveal-scale delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3>Mobile App Development</h3>
+            <p class="service-desc">
+              Creating cross-platform mobile apps for iOS and Android using Flutter and React Native, tailored with
+              responsive navigation and native APIs.
+            </p>
+          </div>
+
+          <!-- Service 3: UI/UX Design -->
+          <div class="service-card glass-card reveal reveal-scale delay-3">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-bezier-curve"></i>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p class="service-desc">
+              Formulating responsive prototypes, Figma layouts, component assets, style guidelines, and wireframes
+              targeting seamless usability.
+            </p>
+          </div>
+
+          <!-- Service 4: Frontend Development -->
+          <div class="service-card glass-card reveal reveal-scale delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>Frontend Development</h3>
+            <p class="service-desc">
+              Coding clean, pixel-perfect frontend layouts using React and raw HTML/CSS, with efficient asset management
+              and smooth interactions.
+            </p>
+          </div>
+
+          <!-- Service 5: Responsive Website Design -->
+          <div class="service-card glass-card reveal reveal-scale delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-tablet-screen-button"></i>
+            </div>
+            <h3>Responsive Web Design</h3>
+            <p class="service-desc">
+              Refining stylesheets to ensure digital content translates perfectly across complex desktop viewports,
+              mobile devices, and screen ratios.
+            </p>
+          </div>
+
+          <!-- Service 6: Website Maintenance -->
+          <div class="service-card glass-card reveal reveal-scale delay-3">
+            <div class="service-icon" aria-hidden="true">
+              <i class="fa-solid fa-arrows-spin"></i>
+            </div>
+            <h3>Website Maintenance</h3>
+            <p class="service-desc">
+              Running server checks, resolving framework dependency issues, checking performance bottlenecks, updating
+              SSL certifications, and backing up databases.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Portfolio Showcases</span>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+          <div class="section-desc">Explore projects across web engineering, mobile development, assembly programming,
+            and design.</div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="project-filter-menu reveal reveal-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web-dev">Web Development</button>
+          <button class="filter-btn" data-filter="mobile-app">Mobile Apps</button>
+          <button class="filter-btn" data-filter="ui-ux">UI/UX Design</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Book Heaven -->
+          <article class="project-card glass-card reveal reveal-up web-dev" data-category="web-dev">
+            <div class="project-image-box">
+              <img src="assets/images/project-book-heaven.svg" alt="Book Heaven online bookstore screenshot">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Book Heaven</h3>
+              <p class="project-desc">
+                A modern online bookstore platform featuring user authentication, session-based shopping cart
+                management, responsive storefront styling, and credit card gateway simulation.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">PHP</span>
+                <span class="project-tag">MySQL</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">CSS3</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of Book Heaven">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub code repository for Book Heaven">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Trivia Challenge Game -->
+          <article class="project-card glass-card reveal reveal-up web-dev" data-category="web-dev">
+            <div class="project-image-box">
+              <img src="assets/images/project-trivia.svg" alt="Trivia Challenge quiz game screen">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Trivia Challenge Game</h3>
+              <p class="project-desc">
+                Interactive educational quiz game featuring category filters, countdown timers, animated scoring bars,
+                LocalStorage leaderboards, and sound dynamics.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">Tailwind CSS</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Web Audio API</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of Trivia Challenge">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub repository for Trivia Challenge">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Typing Speed Analyzer -->
+          <article class="project-card glass-card reveal reveal-up ui-ux" data-category="ui-ux">
+            <div class="project-image-box">
+              <img src="assets/images/project-typing.svg" alt="Typing Speed Analyzer terminal interface">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Typing Speed Analyzer</h3>
+              <p class="project-desc">
+                An Assembly language application executing in DOSBox that handles keyboard interrupts, calculates typing
+                speeds (WPM), and outputs registers.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">x86 Assembly</span>
+                <span class="project-tag">DOS Interrupts</span>
+                <span class="project-tag">IRQ Handler</span>
+                <span class="project-tag">Hardware IO</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of Typing Speed Analyzer">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub repository for Typing Speed Analyzer">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Student Management System -->
+          <article class="project-card glass-card reveal reveal-up web-dev" data-category="web-dev">
+            <div class="project-image-box">
+              <img src="assets/images/project-student-sys.svg" alt="Student Management System screen">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                Academic administration portal enabling faculty to track enrollments, configure course models, input
+                quiz records, and export reports.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">React</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of Student Management System">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub repository for Student Management System">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Mobile Productivity App -->
+          <article class="project-card glass-card reveal reveal-up mobile-app" data-category="mobile-app">
+            <div class="project-image-box">
+              <img src="assets/images/project-productivity.svg"
+                alt="Mobile Productivity App mockup showing phone interface">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">Mobile Productivity App</h3>
+              <p class="project-desc">
+                A cross-platform productivity and task scheduler app offering secure profiles, offline storage, push
+                notifications, and analytics.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">Dart</span>
+                <span class="project-tag">SQLite</span>
+                <span class="project-tag">Provider SDK</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of Mobile Productivity App">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub repository for Mobile Productivity App">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: UI/UX Design Showcase -->
+          <article class="project-card glass-card reveal reveal-up ui-ux" data-category="ui-ux">
+            <div class="project-image-box">
+              <img src="assets/images/project-ui-ux.svg" alt="UI/UX Design Showcase screens">
+            </div>
+            <div class="project-details">
+              <h3 class="project-title">UI/UX Design Showcase</h3>
+              <p class="project-desc">
+                A complete library of interactive wireframes, layouts, typography systems, vector asset definitions, and
+                dark-theme prototypes.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Figma</span>
+                <span class="project-tag">Adobe XD</span>
+                <span class="project-tag">Prototyping</span>
+                <span class="project-tag">Design tokens</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn project-btn-demo" aria-label="Live demo of UI/UX Showcase">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                  class="project-btn project-btn-code" aria-label="GitHub link to design library">
+                  GitHub <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Chronological Pathway</span>
+          <h2 class="section-title">My <span>Experience</span></h2>
+          <div class="section-desc">A vertical progression showing my academic projects, full-stack learning, and design
+            milestones.</div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 2024 -->
+          <div class="timeline-item left reveal reveal-left">
+            <div class="timeline-card glass-card">
+              <span class="timeline-year">2024</span>
+              <h3 class="timeline-title">Foundation &amp; Frontend Design</h3>
+              <p class="timeline-desc">
+                Initiated frontend web design journey. Built responsive layouts with HTML5, CSS3, and JavaScript,
+                mastering accessibility and semantic grids. Completed initial client wireframing contracts.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2025 -->
+          <div class="timeline-item right reveal reveal-right">
+            <div class="timeline-card glass-card">
+              <span class="timeline-year">2025</span>
+              <h3 class="timeline-title">Academic Software Projects</h3>
+              <p class="timeline-desc">
+                Developed computer science projects including assembly registers, low-level compilers, data structures,
+                and database applications. Earned certifications in PHP and MySQL backend design.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2026 -->
+          <div class="timeline-item left reveal reveal-left">
+            <div class="timeline-card glass-card">
+              <span class="timeline-year">2026</span>
+              <h3 class="timeline-title">Full-Stack &amp; Mobile Ecosystems</h3>
+              <p class="timeline-desc">
+                Focused on React, Node.js, and Express stack environments. Created cross-platform mobile apps in
+                Flutter. Formed design guidelines and interactive Figma system templates.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <!-- Stat 1 -->
+          <div class="stat-item reveal reveal-up">
+            <div class="stat-icon" aria-hidden="true">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="stat-number" data-target="18">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stat-item reveal reveal-up delay-1">
+            <div class="stat-icon" aria-hidden="true">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="stat-number" data-target="25">0</div>
+            <div class="stat-label">Technologies Learned</div>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stat-item reveal reveal-up delay-2">
+            <div class="stat-icon" aria-hidden="true">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <!-- Stat 4 -->
+          <div class="stat-item reveal reveal-up delay-3">
+            <div class="stat-icon" aria-hidden="true">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="stat-number" data-target="12">0</div>
+            <div class="stat-label">Certificates Earned</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Feedback &amp; Reviews</span>
+          <h2 class="section-title">Client <span>Reviews</span></h2>
+          <div class="section-desc">Read reviews from mentors, startup clients, and software engineering coordinators.
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Card 1 -->
+          <div class="testimonial-card glass-card reveal reveal-scale delay-1">
+            <p class="testimonial-quote">
+              "Ermias designed our mobile tracker app from sketch to production. His Flutter and database logic are
+              clean, efficient, and well-commented. Extremely responsive design!"
+            </p>
+            <div class="testimonial-client">
+              <img src="assets/images/avatar-client-1.svg" alt="Avatar of Sophia Carter">
+              <div>
+                <div class="client-name">Sophia Carter</div>
+                <div class="client-role">Product Owner, TechFlow Inc.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testimonial-card glass-card reveal reveal-scale delay-2">
+            <p class="testimonial-quote">
+              "Working with Ermias on our bookstore portal was fantastic. He handled the MySQL tables, user sessions,
+              and clean front-end styling. A talented software engineer."
+            </p>
+            <div class="testimonial-client">
+              <img src="assets/images/avatar-client-2.svg" alt="Avatar of David Chen">
+              <div>
+                <div class="client-name">David Chen</div>
+                <div class="client-role">Lead Developer, BookLab</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="testimonial-card glass-card reveal reveal-scale delay-3">
+            <p class="testimonial-quote">
+              "Ermias is an outstanding Computer Science student. His assembly speed analyzer program showed remarkable
+              understanding of interrupt handlers and hardware timers."
+            </p>
+            <div class="testimonial-client">
+              <img src="assets/images/avatar-client-3.svg" alt="Avatar of Dr. Helen Miller">
+              <div>
+                <div class="client-name">Dr. Helen Miller</div>
+                <div class="client-role">CS Professor, Tech University</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Get in Touch</span>
+          <h2 class="section-title">Contact <span>Me</span></h2>
+          <div class="section-desc">Feel free to message me for freelance work, employment invitations, or academic
+            collaboration.</div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Information Details -->
+          <div class="contact-info reveal reveal-left">
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon-box" aria-hidden="true">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <div class="contact-item-title">Send Email</div>
+                <a href="mailto:ermiaslemma2025@gmail.com" class="contact-item-val">ermiaslemma2025@gmail.com</a>
+              </div>
+            </div>
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-icon-box" aria-hidden="true">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <div class="contact-item-title">Call Phone</div>
+                <a href="tel:+251920549438" class="contact-item-val">+251 920549438</a>
+              </div>
+            </div>
+            <!-- Location -->
+            <div class="contact-item">
+              <div class="contact-icon-box" aria-hidden="true">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="contact-item-title">Current Address</div>
+                <span class="contact-item-val">Addis Ababa, Ethiopia</span>
+              </div>
+            </div>
+
+            <!-- Social Networking -->
+            <div class="contact-social-section">
+              <h4 class="contact-social-title">Find Me Online</h4>
+              <div class="social-links">
+                <a href="www.linkedin.com/in/ermias-lemma-4a9a65376" target="_blank" rel="noopener noreferrer"
+                  class="social-icon" aria-label="LinkedIn Profile">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com/ermiaslemma" target="_blank" rel="noopener noreferrer" class="social-icon"
+                  aria-label="GitHub Profile">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="social-icon"
+                  aria-label="Telegram Profile">
+                  <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Cards -->
+          <div class="contact-form-card glass-card reveal reveal-right">
+            <form id="portfolio-contact-form" novalidate>
+              <div class="form-alert success" id="form-success-alert">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Thank you! Your message has been sent
+                successfully.
+              </div>
+              <div class="form-alert error" id="form-error-alert">
+                <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Please complete all fields with a
+                valid email.
+              </div>
+
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="Enter your name..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-control" placeholder="name@example.com..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" class="form-control"
+                  placeholder="Project inquiries, career openings..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Write your message details..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" aria-label="Ermias Lemma Logo">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <span>Ermias</span>.dev
+          </a>
+          <p>
+            Building responsive, secure, and beautiful digital solutions that connect code and creativity.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <nav class="footer-links" aria-label="Footer Navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-socials">
+          <h4>Connect</h4>
+          <p>Let's design and deploy awesome digital experiences together.</p>
+          <div class="footer-social-links">
+            <a href="www.linkedin.com/in/ermias-lemma-4a9a65376" target="_blank" rel="noopener noreferrer"
+              class="social-icon" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/ermiaslemma" target="_blank" rel="noopener noreferrer" class="social-icon"
+              aria-label="GitHub Profile">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="social-icon"
+              aria-label="Telegram Profile">
+              <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ermias Lemma. All rights reserved. Designed with passion.</p>
+        <p>Built with Vanilla HTML, CSS, and JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top button">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- JavaScript Behavior File -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>

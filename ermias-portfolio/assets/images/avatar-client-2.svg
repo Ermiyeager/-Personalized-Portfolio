@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="50" fill="url(#avatarGrad)"/>
+  <!-- Stylized Hair/Beard User -->
+  <!-- Head -->
+  <circle cx="50" cy="50" r="24" fill="#ffedd5"/>
+  <!-- Hair -->
+  <path d="M 28,34 C 28,15 72,15 72,34 Z" fill="#451a03"/>
+  <!-- Eyes -->
+  <circle cx="42" cy="48" r="2" fill="#451a03"/>
+  <circle cx="58" cy="48" r="2" fill="#451a03"/>
+  <!-- Smile -->
+  <path d="M 44,60 C 47,63 53,63 56,60" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round"/>
+  <!-- Beard -->
+  <path d="M 33,52 C 33,70 67,70 67,52 C 67,65 33,65 33,52 Z" fill="#451a03" opacity="0.9"/>
+  <!-- Clothes -->
+  <path d="M 32,73 C 32,73 35,90 50,90 C 65,90 68,73 68,73 Z" fill="#065f46"/>
+</svg>
